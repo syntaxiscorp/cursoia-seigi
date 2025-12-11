@@ -2,9 +2,13 @@
 
 API RESTful minimalista construida con .NET 10 que demuestra las mejores prácticas de desarrollo, seguridad y operaciones (DevSecOps).
 
+[![CI/CD Pipeline](https://github.com/syntaxiscorp/cursoia-seigi/actions/workflows/ci.yml/badge.svg)](https://github.com/syntaxiscorp/cursoia-seigi/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/syntaxiscorp/cursoia-seigi/actions/workflows/codeql.yml/badge.svg)](https://github.com/syntaxiscorp/cursoia-seigi/actions/workflows/codeql.yml)
 [![.NET](https://img.shields.io/badge/.NET-10.0-purple.svg)](https://dotnet.microsoft.com/)
 [![xUnit](https://img.shields.io/badge/Tests-xUnit-green.svg)](https://xunit.net/)
 [![Swagger](https://img.shields.io/badge/API%20Docs-Swagger-85EA2D.svg)](http://localhost:5003/swagger)
+[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 
 ## 📋 Características
 
